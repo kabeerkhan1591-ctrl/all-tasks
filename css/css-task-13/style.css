@@ -991,3 +991,535 @@
     font-size: 11px;
     border-top: 1px solid #F7F0E6;
 }
+
+ /* LAPTOP - 1024px AND ABOVE */
+
+@media (min-width: 1024px) {
+
+    .container1 {
+        display: grid;
+        grid-template-columns: 1fr 2fr 1fr;
+        grid-template-areas: "box1 box2 box3";
+    }
+
+    .box1 { grid-area: box1; }
+    .box2 { grid-area: box2; }
+    .box3 { grid-area: box3; }
+
+    .container2 {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        grid-template-areas: "box4 box5";
+    }
+
+    .box4 { grid-area: box4; width: 100%; }
+    .box5 { grid-area: box5; width: 100%; }
+
+    .container3 {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "box6 box7"
+            "box8 box8"
+            "box9 box10";
+    }
+
+    .box6 { grid-area: box6; }
+    .box7 { grid-area: box7; }
+    .box8 { grid-area: box8; grid-column: auto; }
+    .box9 { grid-area: box9; }
+    .box10 { grid-area: box10; }
+
+    .container4 {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-areas:
+            "box11 box11 box12"
+            "box13a box13b box13c"
+            "box14 box14 box15"
+            "box16 box16 box17";
+    }
+
+    .box11 { grid-area: box11; grid-column: auto; }
+    .box12 { grid-area: box12; }
+
+    .container4 .box13:nth-child(3) { grid-area: box13a; }
+    .container4 .box13:nth-child(4) { grid-area: box13b; }
+    .container4 .box13:nth-child(5) { grid-area: box13c; }
+
+    .box14 { grid-area: box14; grid-column: auto; }
+    .box15 { grid-area: box15; }
+    .box16 { grid-area: box16; grid-column: auto; }
+    .box17 { grid-area: box17; }
+
+    .container5 {
+        display: grid;
+        grid-template-areas:
+            "box18"
+            "box19"
+            "box20"
+            "box21"
+            "box22";
+    }
+
+    .box18 { grid-area: box18; }
+    .box19 { grid-area: box19; }
+    .box20 { grid-area: box20; }
+    .box21 { grid-area: box21; }
+    .box22 { grid-area: box22; }
+
+    .container6 {
+        grid-template-columns: 1.6fr 1fr 1.2fr;
+        grid-template-areas:
+            "box23 box23 box23"
+            "box24 box25 box26";
+    }
+
+    .box23 { grid-area: box23; grid-column: auto; }
+    .box24 { grid-area: box24; }
+    .box25 { grid-area: box25; }
+    .box26 { grid-area: box26; }
+
+    .container7 {
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas:
+            "box27 box27"
+            "box28 box29"
+            "box30 box30";
+    }
+
+    .box27 { grid-area: box27; grid-column: auto; }
+    .box28 { grid-area: box28; }
+    .box29 { grid-area: box29; }
+    .box30 { grid-area: box30; grid-column: auto; }
+
+    .container8 {
+        grid-template-columns: 1fr 1.4fr;
+        grid-template-areas: "box31 box32";
+    }
+
+    .box31 { grid-area: box31; }
+    .box32 { grid-area: box32; }
+
+    .container9 {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-areas:
+            "box33 box34 box35"
+            "box36 box36 box37"
+            "box38 box38 box38";
+    }
+
+    .box33 { grid-area: box33; }
+    .box34 { grid-area: box34; }
+    .box35 { grid-area: box35; }
+    .box36 { grid-area: box36; grid-column: auto; }
+    .box37 { grid-area: box37; }
+    .box38 { grid-area: box38; grid-column: auto; }
+}
+
+
+/* TABLET - 768px TO 1023px */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .container1 {
+        grid-template-columns: 1fr 2fr 1fr;
+        grid-template-areas: "box1 box2 box3";
+        height: auto;
+        min-height: 100px;
+    }
+
+    .box1 { grid-area: box1; }
+    .box2 {
+        grid-area: box2;
+        margin-left: 0;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    .box3 { grid-area: box3; margin-top: 0; }
+
+    .image {
+        width: 100%;
+        max-width: 180px;
+    }
+
+    .container2 {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "box4 box5";
+        padding: 30px 3%;
+    }
+
+    .box4 {
+        grid-area: box4;
+        width: 100%;
+    }
+
+    .box4 h1 { font-size: 45px; }
+    .box4 p { width: 100%; }
+
+    .box5 {
+        grid-area: box5;
+        width: 100%;
+        height: auto;
+    }
+
+    .box5 img {
+        width: 100%;
+        height: auto;
+    }
+
+    .container3 {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "box6 box7"
+            "box8 box8"
+            "box9 box10";
+    }
+
+    .box6 { grid-area: box6; }
+    .box7 { grid-area: box7; }
+    .box8 { grid-area: box8; grid-column: auto; flex-wrap: wrap; }
+    .box9 { grid-area: box9; }
+    .box10 { grid-area: box10; }
+
+    .container4 {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "box11 box12"
+            "box13a box13b"
+            "box13c box13c"
+            "box14 box15"
+            "box16 box17";
+    }
+
+    .box11 { grid-area: box11; grid-column: auto; }
+    .box12 { grid-area: box12; }
+
+    .container4 .box13:nth-child(3) { grid-area: box13a; }
+    .container4 .box13:nth-child(4) { grid-area: box13b; }
+    .container4 .box13:nth-child(5) { grid-area: box13c; }
+
+    .box14 { grid-area: box14; grid-column: auto; }
+    .box15 { grid-area: box15; }
+    .box16 { grid-area: box16; grid-column: auto; }
+    .box17 { grid-area: box17; }
+
+    .container5 {
+        grid-template-areas:
+            "box18"
+            "box19"
+            "box20"
+            "box21"
+            "box22";
+    }
+
+    .box18 { grid-area: box18; }
+    .box19 { grid-area: box19; }
+    .box20 { grid-area: box20; flex-wrap: wrap; }
+    .box21 { grid-area: box21; grid-template-columns: 1fr 1fr; }
+    .box22 { grid-area: box22; }
+
+    .container6 {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "box23 box23"
+            "box24 box25"
+            "box26 box26";
+    }
+
+    .box23 { grid-area: box23; grid-column: auto; }
+    .box24 { grid-area: box24; padding: 0 3%; }
+    .box25 { grid-area: box25; }
+    .box26 { grid-area: box26; }
+
+    .container7 {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "box27 box27"
+            "box28 box29"
+            "box30 box30";
+    }
+
+    .box27 { grid-area: box27; grid-column: auto; }
+    .box28 { grid-area: box28; }
+    .box29 { grid-area: box29; }
+    .box30 { grid-area: box30; grid-column: auto; }
+
+    .container8 {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: "box31 box32";
+        gap: 30px;
+    }
+
+    .box31 { grid-area: box31; }
+    .box32 { grid-area: box32; }
+
+    .row { grid-template-columns: 1fr; }
+
+    .container9 {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "box33 box34"
+            "box35 box35"
+            "box36 box37"
+            "box38 box38";
+    }
+
+    .box33 { grid-area: box33; }
+    .box34 { grid-area: box34; }
+    .box35 { grid-area: box35; }
+    .box36 { grid-area: box36; grid-column: auto; }
+    .box37 { grid-area: box37; }
+    .box38 { grid-area: box38; grid-column: auto; }
+}
+
+
+/* MOBILE - 767px AND BELOW */
+
+@media (max-width: 767px) {
+
+    .container1 {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "box1"
+            "box2"
+            "box3";
+        height: auto;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .box1 { grid-area: box1; width: 100%; height: auto; }
+    .box2 {
+        grid-area: box2;
+        margin: 0;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .box3 {
+        grid-area: box3;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        justify-content: flex-start;
+    }
+
+    .image {
+        width: 100%;
+        max-width: 180px;
+    }
+
+    .container2 {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "box4"
+            "box5";
+        padding: 30px 5%;
+    }
+
+    .box4 { grid-area: box4; width: 100%; }
+    .box4 h1 { font-size: 40px; }
+    .box4 p { width: 100%; }
+
+    .box5 {
+        grid-area: box5;
+        width: 100%;
+        height: auto;
+    }
+
+    .box5 img {
+        width: 100%;
+        height: auto;
+    }
+
+    .hero-buttons { flex-wrap: wrap; }
+
+    .container3 {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "box6"
+            "box7"
+            "box8"
+            "box9"
+            "box10";
+        padding: 30px 5%;
+    }
+
+    .box6 { grid-area: box6; }
+    .box6 h1 { font-size: 35px; }
+
+    .box7 {
+        grid-area: box7;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .box8 {
+        grid-area: box8;
+        grid-column: auto;
+        flex-direction: column;
+    }
+
+    .box8 a { border-right: 0; }
+
+    .box9 { grid-area: box9; }
+    .box9 img { height: auto; }
+
+    .box10 { grid-area: box10; }
+    .box10 h2 { font-size: 32px; }
+    .box10 p { width: 100%; }
+
+    .container4 {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "box11"
+            "box12"
+            "box13a"
+            "box13b"
+            "box13c"
+            "box14"
+            "box15"
+            "box16"
+            "box17";
+    }
+
+    .box11 { grid-area: box11; grid-column: auto; }
+    .box11 p { width: 100%; }
+    .box12 { grid-area: box12; }
+
+    .container4 .box13:nth-child(3) { grid-area: box13a; }
+    .container4 .box13:nth-child(4) { grid-area: box13b; }
+    .container4 .box13:nth-child(5) { grid-area: box13c; }
+
+    .box14 { grid-area: box14; grid-column: auto; }
+    .box14 h2 { font-size: 32px; }
+    .box15 { grid-area: box15; }
+    .box16 { grid-area: box16; grid-column: auto; }
+    .box17 { grid-area: box17; }
+
+    .container5 {
+        grid-template-areas:
+            "box18"
+            "box19"
+            "box20"
+            "box21"
+            "box22";
+    }
+
+    .box18 {
+        grid-area: box18;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 5%;
+    }
+
+    .logos { flex-wrap: wrap; gap: 15px; }
+
+    .box19 {
+        grid-area: box19;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .box19 h2 { font-size: 38px; }
+    .box19 p { width: 100%; }
+
+    .box20 {
+        grid-area: box20;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .box21 {
+        grid-area: box21;
+        grid-template-columns: 1fr;
+    }
+
+    .box22 { grid-area: box22; }
+
+    .container6 {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "box23"
+            "box24"
+            "box25"
+            "box26";
+    }
+
+    .box23 {
+        grid-area: box23;
+        grid-column: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .box23 h2 { font-size: 32px; }
+
+    .box24 {
+        grid-area: box24;
+        padding: 0 5%;
+    }
+
+    .box24 img { height: auto; }
+
+    .box25 { grid-area: box25; padding: 0 5%; }
+    .box26 { grid-area: box26; padding: 0 5%; border-left: 0; }
+
+    .container7 {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "box27"
+            "box28"
+            "box29"
+            "box30";
+    }
+
+    .box27 {
+        grid-area: box27;
+        grid-column: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .box27 h2 { font-size: 32px; }
+    .box28 { grid-area: box28; }
+    .quote { width: 100%; font-size: 28px; }
+    .box29 { grid-area: box29; font-size: 50px; }
+    .box30 { grid-area: box30; grid-column: auto; flex-wrap: wrap; gap: 15px; }
+
+    .container8 {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "box31"
+            "box32";
+        padding: 35px 5%;
+        gap: 30px;
+    }
+
+    .box31 { grid-area: box31; }
+    .box31 h2 { font-size: 32px; }
+    .box32 { grid-area: box32; }
+
+    .row { grid-template-columns: 1fr; }
+
+    .container9 {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "box33"
+            "box34"
+            "box35"
+            "box36"
+            "box37"
+            "box38";
+    }
+
+    .box33 { grid-area: box33; }
+    .box34 { grid-area: box34; border-left: 0; border-right: 0; }
+    .box35 { grid-area: box35; }
+    .box36 { grid-area: box36; grid-column: auto; }
+    .box36 h1 { font-size: 35px; }
+    .box37 { grid-area: box37; border-left: 0; }
+    .box38 { grid-area: box38; grid-column: auto; }
+}
